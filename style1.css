@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+  background-color: #003842;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.all-img {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 10px;
+  width: 90%;
+  max-width: 1200px;
+  /* background-color: #00422e; */
+  padding: 10px;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+  transition: all 0.8s ease;
+  border-radius: 9px;
+}
+
+#img1 {
+  grid-row: span 2;
+}
+
+#img1:hover {
+  box-shadow: 7px 5px 6px aqua;
+}
+
+#img2 {
+  grid-column: span 3;
+  grid-row: span 1;
+}
+
+.all-img img:nth-child(1):hover {
+  box-shadow: 7px 5px 6px aqua;
+}
+.all-img img:nth-child(2):hover {
+  box-shadow: 7px 5px 6px #41450e;
+}
+
+.all-img img:nth-child(3):hover {
+  box-shadow: 7px 5px 6px #1a5b6b;
+}
+.all-img img:nth-child(4):hover {
+  box-shadow: 7px 5px 6px #8a2a1f;
+}
+
+.all-img img:nth-child(5):hover {
+  box-shadow: 7px 5px 6px #125d7e;
+}
